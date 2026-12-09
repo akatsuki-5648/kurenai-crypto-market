@@ -928,3 +928,8 @@
 {"type": "stagnation", "workflow": "crypto_flash_B", "detail": "最新schedule発火から336分経過(閾値30分)", "last_schedule_at": "2026-12-09T02:02:55Z", "ts_utc": 1796801972}
 {"type": "stagnation", "workflow": "crypto_flash_C", "detail": "最新schedule発火から122分経過(閾値30分)", "last_schedule_at": "2026-12-09T05:37:29Z", "ts_utc": 1796801973}
 {"type": "stagnation", "workflow": "crypto_flash_D", "detail": "最新schedule発火から198分経過(閾値30分)", "last_schedule_at": "2026-12-09T04:21:31Z", "ts_utc": 1796801974}
+{"type": "stagnation", "workflow": "crypto_price_notify", "detail": "最新schedule発火から302分経過(閾値15分)", "last_schedule_at": "2026-12-09T17:42:54Z", "ts_utc": 1796856314}
+{"type": "stagnation", "workflow": "crypto_flash_A", "detail": "最新schedule発火から269分経過(閾値30分)", "last_schedule_at": "2026-12-09T18:15:58Z", "ts_utc": 1796856315}
+{"type": "stagnation", "workflow": "crypto_flash_B", "detail": "最新schedule発火から485分経過(閾値30分)", "last_schedule_at": "2026-12-09T14:40:07Z", "ts_utc": 1796856316}
+{"type": "stagnation", "workflow": "crypto_flash_C", "detail": "最新schedule発火から199分経過(閾値30分)", "last_schedule_at": "2026-12-09T19:26:14Z", "ts_utc": 1796856317}
+{"type": "stagnation", "workflow": "crypto_flash_D", "detail": "最新schedule発火から281分経過(閾値30分)", "last_schedule_at": "2026-12-09T18:03:35Z", "ts_utc": 1796856318}
